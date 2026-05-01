@@ -1,0 +1,35 @@
+/* body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+
+.box{
+    height:500px ;
+    width:450px ;
+    border: 1px solid black;
+    margin: 100px auto;
+    border-radius: 30px;
+}
+.box img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    margin-top: 30px;
+    border: 1px solid;
+}
+.box-btn{
+    height: 40px;
+    width: 250px;
+    /* border: 1px solid; */
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.box-btn .fa-pause{
+    display: none;
+}
